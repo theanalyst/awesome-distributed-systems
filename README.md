@@ -74,6 +74,7 @@ While designing distributed systems are hard enough, testing them is even harder
 - [Jepsen](https://github.com/jepsen-io/jepsen) A framework for distributed systems verification, with fault injection
   @aphyr has featured enough times in this list already, but Jepsen and the blog posts that go with are a quintessntial addition to any distributed systems reading list.
 - [Verdi](http://verdi.uwplse.org/) A Framework for Implementing and Formally Verifying Distributed Systems [Paper](http://verdi.uwplse.org/verdi.pdf)
+- [NyxSynth PQC x402 Bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) Zero-dependency Go 1.27 NIST FIPS 203/204 (ML-KEM-768, ML-DSA-65) post-quantum signature harness and TLA+ formal consensus/audit surface for distributed agent settlement.
 
 ## Videos
 - [Distributed Deep Dive](https://www.ably.io/blog/introducing-distributed-deep-dive-interview-series-by-ably-realtime/) interview series by [Ably Relatime](https://ably.io).
